@@ -11,11 +11,11 @@ This repository holds the releases only: the plugin is freeware and its source c
 ## Install
 
 - **Plugin Manager (Open MPC):** find MPL-1 in the list (marked "Closed source") and install it.
-- **By hand:** download `mpl-1-1.8.1-mpc-sdk.zip` from [the latest release](https://github.com/cristobaldion/mpl-1-mpc/releases/latest), unzip it and copy the folder `Chris (Cristobal) Dion - VST - MPL-1` into a `VST2 Plugins` folder on one of the MPC's drives.
+- **By hand:** download `mpl-1-1.9.0-mpc-sdk.zip` from [the latest release](https://github.com/cristobaldion/mpl-1-mpc/releases/latest), unzip it and copy the folder `Chris (Cristobal) Dion - VST - MPL-1` into a `VST2 Plugins` folder on one of the MPC's drives.
 
 Needs MPC OS 3.10.1 or later, with Preferences > Enhancements (Beta) > Enable Enhancements and External Plugin Support turned on. Runs on the MPC X, MPC X SE, MPC Live, MPC Live II, MPC One, MPC One+, MPC Key 61, MPC Key 37, Force, MPC Live III and MPC XL (32-bit and 64-bit builds included).
 
-It also runs on the MPC Sample as Knob FX (firmware 1.4.0 or later; MIDI Config > Dev Enhancements (Beta) > Custom Plug-In Support), installed by hand through the MPC Sample's microSD card: knobs Thresh, Attack, Release; with Shift: Gain, Hold, Lookahd.
+It also runs on the MPC Sample as Knob FX (firmware 1.4.0 or later; MIDI Config > Dev Enhancements (Beta) > Custom Plug-In Support), installed by hand through the MPC Sample's microSD card: knobs Thresh, Attack, Release; with Shift: Gain, Hold, Link.
 
 ## User guide
 
